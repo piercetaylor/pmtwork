@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://pmtwork.com/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://pmtwork.com/assets/img/hero-nepenthes.jpg">
-  <meta name="theme-color" content="#1e2410">
+  <meta name="theme-color" content="#e7f0dc">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,57 +21,59 @@
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span></span></div>
 
-  <header class="topbar">
-    <a class="brand" href="#top">Pierce <i>Taylor</i></a>
-    <nav aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#research">Research</a>
-      <a href="#projects">Projects</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#gallery">Gallery</a>
-    </nav>
+  <!-- ============ INTRO: the photo, full and clear, shrinks into a frame as you scroll ============ -->
+  <header class="intro" id="top">
+    <div class="intro-stage">
+      <figure class="intro-photo">
+        <img src="/assets/img/hero-nepenthes.jpg" alt="Striped red and gold pitcher of Nepenthes veitchii among ferns" width="1700" height="2258">
+        <figcaption><i>Nepenthes veitchii</i>, from my collection</figcaption>
+      </figure>
+      <div class="intro-text">
+        <p class="hello">Hi, I'm</p>
+        <h1>Pierce <em>Taylor</em></h1>
+        <p class="tagline">Plant science, computational biology, and the tools in&nbsp;between.</p>
+      </div>
+      <p class="scroll-hint" aria-hidden="true">Scroll<span></span></p>
+    </div>
   </header>
 
-  <div class="cover" id="top" aria-hidden="true">
-    <img src="/assets/img/hero-nepenthes.jpg" alt="" width="1700" height="2258">
-    <p class="cover-caption"><i>Nepenthes veitchii</i>, from my collection</p>
-  </div>
+  <!-- ============ MAIN: sticky profile on the left, content scrolls on the right ============ -->
+  <div class="layout" id="main">
+    <aside class="side">
+      <img class="avatar" src="/assets/img/headshot.jpg" alt="Pierce Taylor" width="310" height="310">
+      <p class="side-name">Pierce Taylor</p>
+      <p class="side-role">Graduate researcher<br><span>Mendoza-Cózatl Lab · University of Missouri</span></p>
+      <nav class="toc" aria-label="Sections">
+        <a href="#about"><span></span>About</a>
+        <a href="#research"><span></span>Research</a>
+        <a href="#projects"><span></span>Projects</a>
+        <a href="#teaching"><span></span>Teaching</a>
+        <a href="#gallery"><span></span>Gallery</a>
+      </nav>
+      <ul class="social">
+        <li><a href="https://github.com/piercetaylor" rel="me noopener" target="_blank">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/pierce-taylor" rel="me noopener" target="_blank">LinkedIn</a></li>
+        <li><a href="https://orcid.org/0009-0003-5125-5716" rel="me noopener" target="_blank">ORCID</a></li>
+      </ul>
+    </aside>
 
-  <main id="main">
-    <!-- ================= ABOUT ================= -->
-    <section id="about" class="about wrap">
-      <aside class="profile">
-        <img class="avatar" src="/assets/img/headshot.jpg" alt="Pierce Taylor" width="310" height="310">
-        <h1 class="name">Pierce <em>Taylor</em></h1>
-        <p class="title">Graduate researcher</p>
-        <p class="org">Mendoza-Cózatl Lab<br>University of Missouri</p>
-        <ul class="social">
-          <li><a href="https://github.com/piercetaylor" rel="me noopener" target="_blank"><span class="badge gh" aria-hidden="true">&lt;/&gt;</span>GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/pierce-taylor" rel="me noopener" target="_blank"><span class="badge li" aria-hidden="true">in</span>LinkedIn</a></li>
-          <li><a href="https://orcid.org/0009-0003-5125-5716" rel="me noopener" target="_blank"><span class="badge id" aria-hidden="true">iD</span>ORCID</a></li>
-        </ul>
-      </aside>
-
-      <div class="bio">
-        <h2>About</h2>
-        <p class="lead">I study how plant bHLH transcription factors regulate iron homeostasis, using biochemistry together with computational biology and bioinformatics.</p>
-        <p>I'm a master's student in the Mendoza-Cózatl Lab at the University of Missouri, with a graduate certificate in Health Data Science. Most of what I build turns raw biological data into answers: protein structure prediction and molecular dynamics, sequencing pipelines on HPC, browser tools for plant breeders, and machine learning on images and health records. I also teach a graduate course on next-generation sequencing analysis.</p>
-        <p>Away from the bench I grow carnivorous plants and cacti, which is where the pitcher at the top of this page comes from.</p>
-
+    <main class="content">
+      <section id="about" class="sec">
+        <h2 class="reveal">About</h2>
+        <p class="lead reveal">I study how plant bHLH transcription factors regulate iron homeostasis, using biochemistry together with computational biology and bioinformatics.</p>
+        <p class="reveal">I'm a master's student in the Mendoza-Cózatl Lab at the University of Missouri, with a graduate certificate in Health Data Science. Most of what I build turns raw biological data into answers: protein structure prediction and molecular dynamics, sequencing pipelines on HPC, browser tools for plant breeders, and machine learning on images and health records. I also teach a graduate course on next-generation sequencing analysis.</p>
+        <p class="reveal">Away from the bench I grow carnivorous plants and cacti, including the pitcher at the top of this page.</p>
         <div class="facts">
-          <div>
+          <div class="reveal">
             <h3>Interests</h3>
-            <ul class="interests">
-              <li>Transcription factor–DNA recognition</li>
-              <li>Plant iron and metal homeostasis</li>
-              <li>Structural bioinformatics and MD</li>
-              <li>DAP-seq, RNA-seq and scRNA-seq</li>
-              <li>Software for plant breeding</li>
-              <li>Machine learning for biological images</li>
+            <ul class="chips">
+              <li>TF–DNA recognition</li><li>Iron &amp; metal homeostasis</li><li>Structural bioinformatics</li>
+              <li>Molecular dynamics</li><li>DAP-seq · RNA-seq · scRNA-seq</li><li>Plant breeding software</li><li>ML for biological images</li>
             </ul>
           </div>
-          <div>
+          <div class="reveal">
             <h3>Education</h3>
             <ul class="edu">
               <li><b>M.S. student</b><span>University of Missouri</span></li>
@@ -79,201 +81,116 @@
             </ul>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ================= RESEARCH ================= -->
-    <section id="research" class="wrap band">
-      <h2 class="reveal">Research</h2>
-      <div class="research-grid">
-        <article class="rcard reveal">
-          <p class="kind">Structural biology</p>
-          <h3>AlphaFold3 to Amber MD</h3>
-          <p>Takes an AlphaFold3 protein–DNA model through ChimeraX cleanup, tleap topology building and staged equilibration and production MD on a Slurm cluster, for wild-type and mutant systems in parallel.</p>
-          <p class="tags">Amber · ChimeraX · Slurm</p>
-          <p class="actions"><a href="https://github.com/piercetaylor/af3-to-amber-md-sim" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="rcard reveal">
-          <p class="kind">Genomics</p>
-          <h3>Arabidopsis metal-homeostasis knowledge graph</h3>
-          <p>Reproducible Neo4j graph integrating Arabidopsis DAP-seq peaks, JASPAR motifs, gene annotation and yeast two-hybrid evidence.</p>
-          <p class="tags">Python · Neo4j · Cypher</p>
-          <p class="actions"><a href="https://github.com/piercetaylor/arabidopsis-metal-homeostasis-kg" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="rcard reveal">
-          <p class="kind">Computer vision</p>
-          <h3>Sundew segmentation</h3>
-          <p>Sundew (<i>Drosera</i>) photo curation, annotation and segmentation, plus a small CPU model that names the species.</p>
-          <p class="tags">SegFormer · DINOv2</p>
-          <p class="actions"><a href="https://github.com/piercetaylor/sundew-segmenting" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="rcard reveal">
-          <p class="kind">Epigenomics</p>
-          <h3>ATAC-seq peak-caller comparison</h3>
-          <p>Human GM12878 ATAC-seq peak-caller comparison with Slurm workflows and an R Shiny dashboard.</p>
-          <p class="tags">R · Shiny · Slurm</p>
-          <p class="actions"><a href="https://github.com/piercetaylor/ATAC-Seq-peak-calling-comparison" target="_blank" rel="noopener">Code</a></p>
-        </article>
-      </div>
+      <section id="research" class="sec">
+        <h2 class="reveal">Research</h2>
+        <ol class="stem">
+          <li class="node">
+            <p class="kind">Structural biology</p>
+            <h3><a href="https://github.com/piercetaylor/af3-to-amber-md-sim" target="_blank" rel="noopener">AlphaFold3 to Amber MD</a></h3>
+            <p>Takes an AlphaFold3 protein–DNA model through ChimeraX cleanup, tleap topology building and staged equilibration and production MD on a Slurm cluster, for wild-type and mutant systems in parallel.</p>
+            <p class="tags">Amber · ChimeraX · Slurm</p>
+          </li>
+          <li class="node">
+            <p class="kind">Genomics</p>
+            <h3><a href="https://github.com/piercetaylor/arabidopsis-metal-homeostasis-kg" target="_blank" rel="noopener">Arabidopsis metal-homeostasis knowledge graph</a></h3>
+            <p>Reproducible Neo4j graph integrating Arabidopsis DAP-seq peaks, JASPAR motifs, gene annotation and yeast two-hybrid evidence.</p>
+            <p class="tags">Python · Neo4j · Cypher</p>
+          </li>
+          <li class="node">
+            <p class="kind">Computer vision</p>
+            <h3><a href="https://github.com/piercetaylor/sundew-segmenting" target="_blank" rel="noopener">Sundew segmentation</a></h3>
+            <p>Sundew (<i>Drosera</i>) photo curation, annotation and segmentation, plus a small CPU model that names the species.</p>
+            <p class="tags">SegFormer · DINOv2</p>
+          </li>
+          <li class="node">
+            <p class="kind">Epigenomics</p>
+            <h3><a href="https://github.com/piercetaylor/ATAC-Seq-peak-calling-comparison" target="_blank" rel="noopener">ATAC-seq peak-caller comparison</a></h3>
+            <p>Human GM12878 ATAC-seq peak-caller comparison with Slurm workflows and an R Shiny dashboard.</p>
+            <p class="tags">R · Shiny · Slurm</p>
+          </li>
+          <li class="node">
+            <p class="kind">Writing</p>
+            <h3><a href="https://piercetaylor.github.io/mu-pdc-articles/" target="_blank" rel="noopener">MU Plant Diagnostic Clinic articles</a></h3>
+            <p>Co-authored diagnostic reports and disease fact sheets for the University of Missouri Plant Diagnostic Clinic.</p>
+            <p class="tags">Plant pathology · Extension</p>
+          </li>
+        </ol>
+      </section>
 
-      <h3 class="sub reveal">Writing</h3>
-      <ul class="pubs reveal">
-        <li>
-          <a href="https://piercetaylor.github.io/mu-pdc-articles/" target="_blank" rel="noopener">MU Plant Diagnostic Clinic reports and disease fact sheets</a>
-          <span>Co-authored diagnostic reports and extension fact sheets, University of Missouri Plant Diagnostic Clinic.</span>
-        </li>
-      </ul>
-    </section>
-
-    <!-- ================= PROJECTS ================= -->
-    <section id="projects" class="wrap band">
-      <div class="section-head reveal">
-        <h2>Projects</h2>
-        <div class="filters" role="group" aria-label="Filter projects">
+      <section id="projects" class="sec">
+        <h2 class="reveal">Projects</h2>
+        <div class="filters reveal" role="group" aria-label="Filter projects">
           <button type="button" class="on" data-filter="all">All</button>
           <button type="button" data-filter="plants">Plant breeding &amp; lab</button>
           <button type="button" data-filter="ml">ML &amp; health data</button>
           <button type="button" data-filter="data">Data &amp; analytics</button>
           <button type="button" data-filter="fun">For fun</button>
         </div>
-      </div>
-      <div class="pgrid">
-        <article class="pcard" data-cat="plants">
-          <h3>backcross</h3>
-          <p>Characterize near-isogenic and backcross-derived lines against their parents from SNP genotypes, entirely in the browser.</p>
-          <p class="tags">TypeScript</p>
-          <p class="actions"><a href="https://piercetaylor.github.io/backcross/" target="_blank" rel="noopener">Live</a><a href="https://github.com/piercetaylor/backcross" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="pcard" data-cat="plants">
-          <h3>progeny-selector</h3>
-          <p>Ranks progeny in marker-assisted backcross programs: foreground and avoid loci, recurrent-parent recovery, linkage-drag bounds and a weighted score.</p>
-          <p class="tags">Python · Shiny</p>
-          <p class="actions"><a href="https://github.com/piercetaylor/progeny-selector" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="pcard" data-cat="plants">
-          <h3>plate-well-mapper</h3>
-          <p>96-well plate maps for BCA protein assays, Gen5 read mapping and analysis.</p>
-          <p class="tags">Python</p>
-          <p class="actions"><a href="https://github.com/piercetaylor/plate-well-mapper" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="pcard" data-cat="plants">
-          <h3>corn-nutrient-response</h3>
-          <p>Multivariate analysis of a 34 site-year Nebraska corn nutrient-response field trial.</p>
-          <p class="tags">R</p>
-          <p class="actions"><a href="https://github.com/piercetaylor/corn-nutrient-response" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="pcard" data-cat="ml">
-          <h3>brain-mri-imaging</h3>
-          <p>Audits a glioblastoma MRI cohort's DICOM headers, then trains a CNN on 32×32 tumor patches.</p>
-          <p class="tags">PyTorch · DICOM</p>
-          <p class="actions"><a href="https://github.com/piercetaylor/brain-mri-imaging" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="pcard" data-cat="ml">
-          <h3>ml-methods-health-data</h3>
-          <p>Classification, clustering, association rules and regression on public medical data, sharing one gated pipeline.</p>
-          <p class="tags">Python</p>
-          <p class="actions"><a href="https://github.com/piercetaylor/ml-methods-health-data" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="pcard" data-cat="ml">
-          <h3>pulse-forecast</h3>
-          <p>Small GRU forecasting of pulse-oximeter waveforms with recording-held-out evaluation and baselines.</p>
-          <p class="tags">Python</p>
-          <p class="actions"><a href="https://github.com/piercetaylor/pulse-forecast" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="pcard" data-cat="ml">
-          <h3>Teiko technical screen</h3>
-          <p>Immune cell counts from a drug-trial dataset, analyzed and served as a Streamlit app.</p>
-          <p class="tags">Python · Streamlit</p>
-          <p class="actions"><a href="https://piercetaylor-teiko-bob-loblaw.streamlit.app/" target="_blank" rel="noopener">Live</a><a href="https://github.com/piercetaylor/Teiko-Bob-Loblaw" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="pcard" data-cat="data">
-          <h3>ap-spend-analytics</h3>
-          <p>Federal contract spending to Missouri vendors, modelled with dbt and DuckDB, with finance controls and SCD2 history.</p>
-          <p class="tags">dbt · DuckDB</p>
-          <p class="actions"><a href="https://github.com/piercetaylor/ap-spend-analytics" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="pcard" data-cat="data">
-          <h3>Missouri workforce pay</h3>
-          <p>Tableau dashboard of Missouri state employee pay by year, department and job title.</p>
-          <p class="tags">Tableau · Python</p>
-          <p class="actions"><a href="https://public.tableau.com/app/profile/pierce.taylor2096/viz/MissouriStateWorkforcePay/MissouriStateWorkforcePay" target="_blank" rel="noopener">Live</a><a href="https://github.com/piercetaylor/mo-workforce-dashboard" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="pcard" data-cat="data">
-          <h3>License Bond Finder</h3>
-          <p>Look up the license and permit bonds a state requires for a business activity, with the statute behind each answer.</p>
-          <p class="tags">TypeScript · Terraform</p>
-          <p class="actions"><a href="https://bonds.pmtwork.com" target="_blank" rel="noopener">Live</a><a href="https://github.com/piercetaylor/license-bond-finder" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="pcard" data-cat="data">
-          <h3>AgriFlow</h3>
-          <p>Food supply chain intelligence agent built at the MUIDSI Hackathon 2026.</p>
-          <p class="tags">LangGraph</p>
-          <p class="actions"><a href="https://agriflow-team02.netlify.app/" target="_blank" rel="noopener">Live</a><a href="https://github.com/piercetaylor/muidsi-hackathon-2026" target="_blank" rel="noopener">Code</a></p>
-        </article>
-        <article class="pcard" data-cat="fun">
-          <h3>Mizzou Simulator</h3>
-          <p>Multiplayer browser rendering of the Columbia, MO campus. A fan project, not affiliated with the University of Missouri.</p>
-          <p class="tags">JavaScript</p>
-          <p class="actions"><a href="https://mizzousimulator.com" target="_blank" rel="noopener">Live</a><a href="https://github.com/piercetaylor/mizzou-simulator" target="_blank" rel="noopener">Code</a></p>
-        </article>
-      </div>
-    </section>
+        <div class="pgrid">
+          <article class="pcard reveal" data-cat="plants"><h3>backcross</h3><p>Characterize near-isogenic and backcross-derived lines against their parents from SNP genotypes, entirely in the browser.</p><p class="tags">TypeScript</p><p class="actions"><a href="https://piercetaylor.github.io/backcross/" target="_blank" rel="noopener">Live</a><a href="https://github.com/piercetaylor/backcross" target="_blank" rel="noopener">Code</a></p></article>
+          <article class="pcard reveal" data-cat="plants"><h3>progeny-selector</h3><p>Ranks progeny in marker-assisted backcross programs: foreground and avoid loci, recurrent-parent recovery, linkage-drag bounds and a weighted score.</p><p class="tags">Python · Shiny</p><p class="actions"><a href="https://github.com/piercetaylor/progeny-selector" target="_blank" rel="noopener">Code</a></p></article>
+          <article class="pcard reveal" data-cat="plants"><h3>plate-well-mapper</h3><p>96-well plate maps for BCA protein assays, Gen5 read mapping and analysis.</p><p class="tags">Python</p><p class="actions"><a href="https://github.com/piercetaylor/plate-well-mapper" target="_blank" rel="noopener">Code</a></p></article>
+          <article class="pcard reveal" data-cat="plants"><h3>corn-nutrient-response</h3><p>Multivariate analysis of a 34 site-year Nebraska corn nutrient-response field trial.</p><p class="tags">R</p><p class="actions"><a href="https://github.com/piercetaylor/corn-nutrient-response" target="_blank" rel="noopener">Code</a></p></article>
+          <article class="pcard reveal" data-cat="ml"><h3>brain-mri-imaging</h3><p>Audits a glioblastoma MRI cohort's DICOM headers, then trains a CNN on 32×32 tumor patches.</p><p class="tags">PyTorch · DICOM</p><p class="actions"><a href="https://github.com/piercetaylor/brain-mri-imaging" target="_blank" rel="noopener">Code</a></p></article>
+          <article class="pcard reveal" data-cat="ml"><h3>ml-methods-health-data</h3><p>Classification, clustering, association rules and regression on public medical data, sharing one gated pipeline.</p><p class="tags">Python</p><p class="actions"><a href="https://github.com/piercetaylor/ml-methods-health-data" target="_blank" rel="noopener">Code</a></p></article>
+          <article class="pcard reveal" data-cat="ml"><h3>pulse-forecast</h3><p>Small GRU forecasting of pulse-oximeter waveforms with recording-held-out evaluation and baselines.</p><p class="tags">Python</p><p class="actions"><a href="https://github.com/piercetaylor/pulse-forecast" target="_blank" rel="noopener">Code</a></p></article>
+          <article class="pcard reveal" data-cat="ml"><h3>Teiko technical screen</h3><p>Immune cell counts from a drug-trial dataset, analyzed and served as a Streamlit app.</p><p class="tags">Python · Streamlit</p><p class="actions"><a href="https://piercetaylor-teiko-bob-loblaw.streamlit.app/" target="_blank" rel="noopener">Live</a><a href="https://github.com/piercetaylor/Teiko-Bob-Loblaw" target="_blank" rel="noopener">Code</a></p></article>
+          <article class="pcard reveal" data-cat="data"><h3>ap-spend-analytics</h3><p>Federal contract spending to Missouri vendors, modelled with dbt and DuckDB, with finance controls and SCD2 history.</p><p class="tags">dbt · DuckDB</p><p class="actions"><a href="https://github.com/piercetaylor/ap-spend-analytics" target="_blank" rel="noopener">Code</a></p></article>
+          <article class="pcard reveal" data-cat="data"><h3>Missouri workforce pay</h3><p>Tableau dashboard of Missouri state employee pay by year, department and job title.</p><p class="tags">Tableau · Python</p><p class="actions"><a href="https://public.tableau.com/app/profile/pierce.taylor2096/viz/MissouriStateWorkforcePay/MissouriStateWorkforcePay" target="_blank" rel="noopener">Live</a><a href="https://github.com/piercetaylor/mo-workforce-dashboard" target="_blank" rel="noopener">Code</a></p></article>
+          <article class="pcard reveal" data-cat="data"><h3>License Bond Finder</h3><p>Look up the license and permit bonds a state requires for a business activity, with the statute behind each answer.</p><p class="tags">TypeScript · Terraform</p><p class="actions"><a href="https://bonds.pmtwork.com" target="_blank" rel="noopener">Live</a><a href="https://github.com/piercetaylor/license-bond-finder" target="_blank" rel="noopener">Code</a></p></article>
+          <article class="pcard reveal" data-cat="data"><h3>AgriFlow</h3><p>Food supply chain intelligence agent built at the MUIDSI Hackathon 2026.</p><p class="tags">LangGraph</p><p class="actions"><a href="https://agriflow-team02.netlify.app/" target="_blank" rel="noopener">Live</a><a href="https://github.com/piercetaylor/muidsi-hackathon-2026" target="_blank" rel="noopener">Code</a></p></article>
+          <article class="pcard reveal" data-cat="fun"><h3>Mizzou Simulator</h3><p>Multiplayer browser rendering of the Columbia, MO campus. A fan project, not affiliated with the University of Missouri.</p><p class="tags">JavaScript</p><p class="actions"><a href="https://mizzousimulator.com" target="_blank" rel="noopener">Live</a><a href="https://github.com/piercetaylor/mizzou-simulator" target="_blank" rel="noopener">Code</a></p></article>
+        </div>
+      </section>
 
-    <!-- ================= TEACHING ================= -->
-    <section id="teaching" class="wrap band">
-      <h2 class="reveal">Teaching</h2>
-      <article class="entry reveal">
-        <p class="when">Instructor<br><span>University of Missouri</span></p>
-        <div>
+      <section id="teaching" class="sec">
+        <h2 class="reveal">Teaching</h2>
+        <article class="teach reveal">
+          <p class="kind">Instructor · University of Missouri</p>
           <h3>PLNT_SCI 4002/7001 · Next-Generation Sequencing Analysis</h3>
           <p>I designed and teach this graduate course on the Hellbender HPC cluster. It runs from read QC through differential expression, peak calling and motif analysis, with worked RNA-seq, DAP-seq and scRNA-seq pipelines published as a Jupyter Book.</p>
           <p class="actions"><a href="https://piercetaylor.github.io/ps7001-next-generation-sequencing-analysis-course/" target="_blank" rel="noopener">Course site</a><a href="https://github.com/piercetaylor/ps7001-next-generation-sequencing-analysis-course" target="_blank" rel="noopener">Code</a></p>
-        </div>
-      </article>
-    </section>
+        </article>
+      </section>
+    </main>
+  </div>
 
-    <!-- ================= GALLERY ================= -->
-    <section id="gallery" class="wrap band">
-      <div class="section-head reveal">
-        <h2>Gallery</h2>
-        <div class="filters" role="tablist" aria-label="Gallery">
-          <button type="button" class="on" role="tab" aria-selected="true" data-tab="plants">Greenhouse</button>
-          <button type="button" role="tab" aria-selected="false" data-tab="research">At the bench</button>
-        </div>
+  <!-- ============ GALLERY: pinned, scrolls sideways as you scroll down ============ -->
+  <section id="gallery" class="hscroll" aria-label="Gallery">
+    <div class="hscroll-stage">
+      <div class="hscroll-track">
+        <div class="hlabel"><h2>Greenhouse</h2><p>Carnivorous plants, cacti and a few others I grow.</p></div>
+        <!-- PLANT PHOTOS: assets/img/plants/, one <figure> each -->
+        <figure><img src="/assets/img/plants/nepenthes-striped-peristome.jpg" alt="Nepenthes pitcher with a striped peristome" width="1120" height="1400"><figcaption>Nepenthes, striped peristome</figcaption></figure>
+        <figure><img src="/assets/img/plants/sarracenia-pitcher.jpg" alt="White Sarracenia pitcher with red veins" width="1120" height="1400"><figcaption>Sarracenia pitcher</figcaption></figure>
+        <figure><img src="/assets/img/plants/nepenthes-speckled.jpg" alt="Upright speckled Nepenthes pitcher" width="1120" height="1400"><figcaption>Nepenthes, speckled upper pitcher</figcaption></figure>
+        <figure><img src="/assets/img/plants/astrophytum-asterias-flower.jpg" alt="Star cactus with a pale yellow flower" width="1120" height="1400"><figcaption>Astrophytum asterias in flower</figcaption></figure>
+        <figure><img src="/assets/img/plants/nepenthes-green-pitcher.jpg" alt="Green Nepenthes pitcher with red speckles" width="1120" height="1400"><figcaption>Nepenthes, lower pitcher</figcaption></figure>
+        <figure><img src="/assets/img/plants/cactus-magenta-flower.jpg" alt="Globular cactus with a magenta flower against the sky" width="1120" height="1400"><figcaption>Cactus in flower</figcaption></figure>
+        <figure><img src="/assets/img/plants/terrarium.jpg" alt="Nepenthes pitcher in a planted terrarium" width="1120" height="1400"><figcaption>Terrarium</figcaption></figure>
+        <figure><img src="/assets/img/plants/astrophytum-yellow-flower.jpg" alt="Astrophytum with a yellow flower on a greenhouse shelf" width="1120" height="1400"><figcaption>Astrophytum in flower</figcaption></figure>
+        <figure><img src="/assets/img/plants/blue-cactus.jpg" alt="Blue-green cactus from above" width="1120" height="1400"><figcaption>Cactus, top-down</figcaption></figure>
+        <figure><img src="/assets/img/plants/passiflora-incarnata.jpg" alt="Purple passionflower with fringed corona" width="1120" height="1400"><figcaption>Passiflora incarnata</figcaption></figure>
+        <figure><img src="/assets/img/plants/floating-ferns.jpg" alt="Floating fern leaves on water" width="1120" height="1400"><figcaption>Floating ferns</figcaption></figure>
+        <div class="hlabel"><h2>At the bench</h2><p>Cultures, microscopy and plant disease.</p></div>
+        <!-- RESEARCH PHOTOS: assets/img/research/, one <figure> each -->
+        <figure><img src="/assets/img/research/fungal-isolates-grid.jpg" alt="Grid of agar plates with fungal isolates" width="1120" height="1400"><figcaption>Fungal isolates, plate set</figcaption></figure>
+        <figure><img src="/assets/img/research/fungal-culture-grey.jpg" alt="Agar plate with four grey fungal colonies" width="1120" height="1400"><figcaption>Fungal culture</figcaption></figure>
+        <figure><img src="/assets/img/research/fungal-culture-black.jpg" alt="Agar plate with dark fungal colonies" width="1120" height="1400"><figcaption>Fungal culture</figcaption></figure>
+        <figure><img src="/assets/img/research/fungal-culture-purple.jpg" alt="Agar plate with purple-pigmented fungal growth" width="1120" height="1400"><figcaption>Pigmented fungal culture</figcaption></figure>
+        <figure><img src="/assets/img/research/fungal-culture-dense.jpg" alt="Agar plate covered in dense dark mycelium" width="1120" height="1400"><figcaption>Fungal culture</figcaption></figure>
+        <figure><img src="/assets/img/research/paired-plates.jpg" alt="Two agar plates with four colonies each" width="1120" height="1400"><figcaption>Paired cultures</figcaption></figure>
+        <figure><img src="/assets/img/research/microscope-view.jpg" alt="Fungal structure seen through a microscope eyepiece" width="1120" height="1400"><figcaption>Under the microscope</figcaption></figure>
+        <figure><img src="/assets/img/research/leaf-lesions.jpg" alt="Close-up of brown lesions on a leaf" width="1120" height="1400"><figcaption>Leaf lesions, close-up</figcaption></figure>
       </div>
-      <!-- PLANT GALLERY: photos in assets/img/plants/, one <figure> each -->
-      <div class="gallery" data-gallery="plants" role="tabpanel">
-      <figure><img src="/assets/img/plants/nepenthes-striped-peristome.jpg" alt="Nepenthes pitcher with a striped peristome" width="1054" height="1400" loading="lazy"><figcaption>Nepenthes, striped peristome</figcaption></figure>
-      <figure><img src="/assets/img/plants/sarracenia-pitcher.jpg" alt="White Sarracenia pitcher with red veins" width="1400" height="1400" loading="lazy"><figcaption>Sarracenia pitcher</figcaption></figure>
-      <figure><img src="/assets/img/plants/nepenthes-speckled.jpg" alt="Upright speckled Nepenthes pitcher" width="1054" height="1400" loading="lazy"><figcaption>Nepenthes, speckled upper pitcher</figcaption></figure>
-      <figure><img src="/assets/img/plants/astrophytum-asterias-flower.jpg" alt="Star cactus with a pale yellow flower" width="1050" height="1400" loading="lazy"><figcaption>Astrophytum asterias in flower</figcaption></figure>
-      <figure><img src="/assets/img/plants/nepenthes-green-pitcher.jpg" alt="Green Nepenthes pitcher with red speckles" width="1054" height="1400" loading="lazy"><figcaption>Nepenthes, lower pitcher</figcaption></figure>
-      <figure><img src="/assets/img/plants/cactus-magenta-flower.jpg" alt="Globular cactus with a magenta flower against the sky" width="1050" height="1400" loading="lazy"><figcaption>Cactus in flower</figcaption></figure>
-      <figure><img src="/assets/img/plants/terrarium.jpg" alt="Nepenthes pitcher in a planted terrarium" width="1050" height="1400" loading="lazy"><figcaption>Terrarium</figcaption></figure>
-      <figure><img src="/assets/img/plants/astrophytum-yellow-flower.jpg" alt="Astrophytum with a yellow flower on a greenhouse shelf" width="1054" height="1400" loading="lazy"><figcaption>Astrophytum in flower</figcaption></figure>
-      <figure><img src="/assets/img/plants/blue-cactus.jpg" alt="Blue-green cactus from above" width="1400" height="1400" loading="lazy"><figcaption>Cactus, top-down</figcaption></figure>
-      <figure><img src="/assets/img/plants/passiflora-incarnata.jpg" alt="Purple passionflower with fringed corona" width="1400" height="1400" loading="lazy"><figcaption>Passiflora incarnata</figcaption></figure>
-      <figure><img src="/assets/img/plants/floating-ferns.jpg" alt="Floating fern leaves on water" width="1054" height="1400" loading="lazy"><figcaption>Floating ferns</figcaption></figure>
-      </div>
-      <!-- RESEARCH GALLERY: photos in assets/img/research/, one <figure> each -->
-      <div class="gallery" data-gallery="research" role="tabpanel" hidden>
-      <figure><img src="/assets/img/research/fungal-isolates-grid.jpg" alt="Grid of agar plates with fungal isolates" width="1400" height="1050" loading="lazy"><figcaption>Fungal isolates, plate set</figcaption></figure>
-      <figure><img src="/assets/img/research/fungal-culture-grey.jpg" alt="Agar plate with four grey fungal colonies" width="1050" height="1400" loading="lazy"><figcaption>Fungal culture</figcaption></figure>
-      <figure><img src="/assets/img/research/fungal-culture-black.jpg" alt="Agar plate with dark fungal colonies" width="1050" height="1400" loading="lazy"><figcaption>Fungal culture</figcaption></figure>
-      <figure><img src="/assets/img/research/fungal-culture-purple.jpg" alt="Agar plate with purple-pigmented fungal growth" width="1050" height="1400" loading="lazy"><figcaption>Pigmented fungal culture</figcaption></figure>
-      <figure><img src="/assets/img/research/fungal-culture-dense.jpg" alt="Agar plate covered in dense dark mycelium" width="1050" height="1400" loading="lazy"><figcaption>Fungal culture</figcaption></figure>
-      <figure><img src="/assets/img/research/paired-plates.jpg" alt="Two agar plates with four colonies each" width="1400" height="1050" loading="lazy"><figcaption>Paired cultures</figcaption></figure>
-      <figure><img src="/assets/img/research/microscope-view.jpg" alt="Fungal structure seen through a microscope eyepiece" width="1050" height="1400" loading="lazy"><figcaption>Under the microscope</figcaption></figure>
-      <figure><img src="/assets/img/research/leaf-lesions.jpg" alt="Close-up of brown lesions on a leaf" width="1050" height="1400" loading="lazy"><figcaption>Leaf lesions, close-up</figcaption></figure>
-      </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
   <footer class="footer">
-    <div class="wrap">
-      <p>Pierce Taylor · <a href="https://github.com/piercetaylor" rel="me noopener" target="_blank">GitHub</a> · <a href="https://www.linkedin.com/in/pierce-taylor" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://orcid.org/0009-0003-5125-5716" rel="me noopener" target="_blank">ORCID</a></p>
-      <small>© <span id="year">2026</span> pmtwork.com</small>
-    </div>
+    <p>Pierce Taylor · <a href="https://github.com/piercetaylor" rel="me noopener" target="_blank">GitHub</a> · <a href="https://www.linkedin.com/in/pierce-taylor" rel="me noopener" target="_blank">LinkedIn</a> · <a href="https://orcid.org/0009-0003-5125-5716" rel="me noopener" target="_blank">ORCID</a></p>
+    <small>© <span id="year">2026</span> pmtwork.com</small>
   </footer>
 
   <dialog class="lightbox" aria-label="Photo viewer">
