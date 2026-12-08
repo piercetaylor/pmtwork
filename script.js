@@ -7,8 +7,6 @@
   const bar = document.querySelector(".progress");
   const intro = document.querySelector(".intro");
   const photo = document.querySelector(".intro-photo");
-  const text = document.querySelector(".intro-text");
-  const hint = document.querySelector(".scroll-hint");
   const stem = document.querySelector(".stem");
   const nodes = [...document.querySelectorAll(".node")];
   const hs = document.querySelector(".hscroll");
@@ -28,11 +26,8 @@
     bar.style.setProperty("--p", clamp(y / (document.documentElement.scrollHeight - vh)));
     if (reduce) return;
 
-    // Intro: photo full-bleed at the top, shrinks aside while the name slides in.
-    const s = clamp(y / (intro.offsetHeight - vh) * 1.15);
-    photo.style.setProperty("--s", s);
-    text.style.setProperty("--s", clamp((s - .35) / .55));
-    hint.style.setProperty("--s", s);
+    // Intro: the photo starts full-bleed and settles into a framed print as you scroll.
+    photo.style.setProperty("--s", clamp(y / (intro.offsetHeight - vh)));
 
     // Research stem grows with scroll; each node lights as the stem reaches it.
     const r = stem.getBoundingClientRect();
@@ -70,7 +65,7 @@
     for (const e of entries) if (e.isIntersecting)
       links.forEach((a) => a.classList.toggle("active", a.hash === "#" + e.target.id));
   }, { rootMargin: "-45% 0px -50% 0px" });
-  document.querySelectorAll("#about, #research, #projects, #teaching, #gallery").forEach((s) => spy.observe(s));
+  document.querySelectorAll("#about, #research, #projects, #gallery").forEach((s) => spy.observe(s));
 
   // Project filters.
   const fbtns = document.querySelectorAll(".filters button");
